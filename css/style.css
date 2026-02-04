@@ -1,0 +1,469 @@
+.click{
+    max-width: 1448px;
+   
+    background-color: #50458C;
+    color: #FAFAFA;
+    font-size: 16px;
+     font-family: "Nunito", sans-serif;
+     text-align: center;
+     margin-top: 10px;
+     display: flex;
+     justify-content: center;
+}
+.click p{
+    margin-left: 50px;
+    margin-top: 10px;
+}
+.container{
+    max-width: 1448px;
+    margin: 0 auto;
+}
+
+.click p span{
+    font-weight: bold;
+}
+.user{
+    background-color: #FAFAFA;
+}
+.clickimg{
+    margin-left: 50px;
+
+}
+.logo{
+    margin-top: 40px;
+    background-color: #FAFAFA;
+    display: flex;
+    justify-content: center
+    ;
+    align-items: start;
+    gap: 10px;
+    padding: 25px 0;
+}
+.logo img{
+   margin-top: 5px;
+  
+}
+.logo h1{
+     font-size: 32px;
+   font-weight: normal;
+   letter-spacing: 5px;
+   color: #222222;
+   text-transform: uppercase;
+    font-family: "Quicksand", sans-serif;
+}
+.links{
+    background-color:#FAFAFA;
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 10px 0;
+}
+.links ul{
+    list-style-type: none;
+ display: flex;
+ gap: 20px;
+margin-top: 10px;
+}
+.links a{
+    text-decoration: none;
+    color: #222222;
+    font-size: 16px;
+     font-family: "Istok Web", sans-serif;
+}
+#searchbar{
+  border: none;
+  background-color: #FAFAFA;
+  padding: 5px 0;
+}
+
+/* --------------- banner ------------------ */
+#banner{
+    margin-top: 40px;
+}
+.bannerwrapper{
+    /* background-image: url("../images/Rectangle\ 2.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat; */
+     position: relative;
+}    
+.title{
+    width: 800px;
+    height: 400px;
+    /* background-color: rgb(77, 77, 74); */
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   position: absolute;
+   right: -5px;
+   top: 150px;
+}
+
+.title h1{
+    font-size: 48px;
+    font-family: "Gothic A1", sans-serif;
+    color: #FAFAFA;
+    letter-spacing:2px;
+    font-weight: bold;
+    max-width: 640px;
+   
+}
+.title p{
+    font-size: 24px;
+    font-family: "Gothic A1", sans-serif;
+    color: #FAFAFA;
+    letter-spacing: 1px;
+    max-width: 580px;
+   /* margin-left: 30px; */
+   margin-top: 36px;
+   text-align: center;
+}
+
+.titlebtn button{
+   background-color: #0D88BC;
+   color: #FAFAFA;
+    font-family: "Gothic A1", sans-serif;
+    margin-top: 44px;
+    border: none;
+    font-size: 18px;
+    font-weight: medium;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/* -------------category -------------------- */
+
+#category{
+    margin-top: 40px;
+    
+}
+.cgpart{
+    background-color: #FAFAFA;
+    padding: 105px 95px;
+}
+
+.cgbtn button{
+     background-color: #0D88BC;
+   color: #FAFAFA;
+    font-family: "Gothic A1", sans-serif;
+    margin-top: 60px;
+    border: none;
+    font-size: 18px;
+    font-weight: medium;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.cgbtn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cgpart h1{
+    font-size: 24px;
+    font-weight: medium;
+     font-family: "Gothic A1", sans-serif;
+     color: #465E8A;
+     letter-spacing: 1px;
+     text-transform: uppercase;
+}
+.cgtxt{
+ display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cgimg{
+   max-width: 1248px;
+   display: flex;
+   flex-wrap: nowrap;
+    margin-left: -70px;
+    margin-top: 48px;
+}
+.cgdetails ul{
+    list-style-type: none;
+    display: flex;
+    gap: 350px;
+}
+.cgdetails a{
+    text-decoration: none;
+    color: #465E8A;
+     font-family: "Gothic A1", sans-serif;
+     font-size: 24px;
+     font-weight: medium;
+     letter-spacing: 1px;
+    
+}
+.top{
+    margin-left: 100px;
+}
+.btm{
+    margin-left: 50px;
+}
+
+/* -------------arrival part -------------------- */
+#arrival{
+    margin-top: 40px;
+padding: 100px 0;
+}
+
+.artxt h1{
+    font-size: 24px;
+    font-weight: medium;
+     font-family: "Gothic A1", sans-serif;
+     color: #465E8A;
+     letter-spacing: 1px;
+     text-transform: uppercase;
+}
+.artxt{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.arcard1{
+    width: 201px;
+display: flex;
+flex-direction: column;
+gap: 16px;
+
+}
+.arcards{
+    display: flex;
+    gap: 8px;
+    margin-top: 46px;
+    margin-left: 75px;
+}
+.arcard1 a{
+    text-decoration: none;
+    font-family: "Gothic A1", sans-serif;
+    font-size: 16px;
+    font-weight: medium;
+
+    color: #8090A9;
+   
+}
+/* ---------------2nd category -------------------------- */
+#category{
+    margin-top: 40px;
+    
+}
+.cgpart2{
+    background-color: #2A2D34;
+    padding: 105px 95px;
+}
+
+.cgbtn button{
+     background-color: #0D88BC;
+   color: #FAFAFA;
+    font-family: "Gothic A1", sans-serif;
+    margin-top: 60px;
+    border: none;
+    font-size: 18px;
+    font-weight: medium;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.cgbtn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cgpart2 h1{
+    font-size: 24px;
+    font-weight: medium;
+     font-family: "Gothic A1", sans-serif;
+     color: #FAFAFA;
+     letter-spacing: 1px;
+     text-transform: uppercase;
+}
+.cgtxt2{
+ display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cgimg{
+   max-width: 1248px;
+   display: flex;
+   flex-wrap: nowrap;
+    margin-left: -70px;
+    margin-top: 48px;
+}
+.cgdetails2 .cglists{
+    list-style-type: none;
+    display: flex;
+    gap: 350px;
+    position: relative;
+}
+.cgdetails2 a{
+    text-decoration: none;
+    color: #FAFAFA;
+     font-family: "Gothic A1", sans-serif;
+     font-size: 48px;
+     font-weight: bolder;
+  
+    
+}
+
+.top2{
+    position: absolute;
+    top: -90px;
+    left: -30px;
+}
+.btm2{
+    position: absolute;
+    top: -90px;
+    left: 450px;
+    
+}
+.btm2 a{
+    color: black;
+}
+.swim2{
+    position: absolute;
+    top: -90px;
+  right: -30px;
+}
+/* --------------- footer part -------------- */
+
+#footer{
+    margin: 40px 0;
+}
+.footerwrapper2{
+    background-color: #FAFAFA;
+    padding: 96px 250px;
+  
+}
+.alllinks{
+      display: flex;
+  
+    gap: 100px;
+}
+.fitma2 h4{
+    color:#222222;
+    font-size: 36px;
+    font-weight: normal;
+     font-family: "Istok Web", sans-serif;
+     margin-left: 30px;
+}
+.footerlinks2{
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 16px;
+}
+
+.footerlinks2 a{
+    text-decoration: none;
+    color: #222222;
+    font-size: 16px;
+     font-family: "Gothic A1", sans-serif;
+}
+.aboutlinks2 h4{
+     color:#222222 ;
+    font-size: 16px;
+    font-weight: bold;
+     font-family: "Gothic A1", sans-serif;
+     margin-left: 30px;
+}
+.contactlinks2 h4{
+     color:#222222 ;
+    font-size: 16px;
+    font-weight: bold;
+     font-family: "Gothic A1", sans-serif;
+     margin-left: 30px;
+}
+
+.shoplinks2 h4{
+     color:#222222 ;
+    font-size: 16px;
+    font-weight: bold;
+     font-family: "Gothic A1", sans-serif;
+     margin-left: 30px;
+}
+.policylinks{
+    list-style-type: none;
+    display: flex;
+margin-top: 70px;
+    gap: 50px;
+    justify-content: center;
+}
+.policylinks a{
+    text-decoration: none;
+    color: #FAFAFA;
+    font-size: 16px;
+     font-family: "Gothic A1", sans-serif;
+}
+
+/* ----------- replica footer ----------------- */
+
+#footer{
+    margin: 40px 0;
+}
+.footerwrapper{
+    background-color: #2A2D34;
+    padding: 96px 250px;
+  
+}
+.alllinks{
+      display: flex;
+  
+    gap: 100px;
+}
+.fitma h4{
+    color:#FAFAFA ;
+    font-size: 36px;
+    font-weight: normal;
+     font-family: "Istok Web", sans-serif;
+     margin-left: 30px;
+}
+.footerlinks{
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 16px;
+}
+
+.footerlinks a{
+    text-decoration: none;
+    color: #FAFAFA;
+    font-size: 16px;
+     font-family: "Gothic A1", sans-serif;
+}
+.aboutlinks h4{
+     color:#FAFAFA ;
+    font-size: 16px;
+    font-weight: bold;
+     font-family: "Gothic A1", sans-serif;
+     margin-left: 30px;
+}
+.contactlinks h4{
+     color:#FAFAFA ;
+    font-size: 16px;
+    font-weight: bold;
+     font-family: "Gothic A1", sans-serif;
+     margin-left: 30px;
+}
+
+.shoplinks h4{
+     color:#FAFAFA ;
+    font-size: 16px;
+    font-weight: bold;
+     font-family: "Gothic A1", sans-serif;
+     margin-left: 30px;
+}
+.policylinks2{
+    list-style-type: none;
+    display: flex;
+margin-top: 70px;
+    gap: 50px;
+    justify-content: center;
+}
+.policylinks2 a{
+    text-decoration: none;
+    color: #222222;
+    font-size: 16px;
+     font-family: "Gothic A1", sans-serif;
+}
+
